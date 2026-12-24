@@ -1,0 +1,366 @@
+day,date,type,category,topic,status
+1,2027-01-01,New blog,Hard water basics,signs of hard water at home,Planned
+2,2027-01-02,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+3,2027-01-03,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+4,2027-01-04,New blog,Water softeners,how a softener works,Planned
+5,2027-01-05,New blog,Softener care,how to refill salt,Planned
+6,2027-01-06,New blog,Bathroom softeners,bathroom vs whole-house softener,Planned
+7,2027-01-07,New blog,Washing machines,hard water and washing machines,Planned
+8,2027-01-08,New blog,RO purifiers,RO vs UV vs UF,Planned
+9,2027-01-09,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+10,2027-01-10,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+11,2027-01-11,New blog,Purifier care,yearly purifier costs,Planned
+12,2027-01-12,New blog,Sand filters,muddy borewell water,Planned
+13,2027-01-13,New blog,Iron removal,yellow water and iron,Planned
+14,2027-01-14,New blog,Carbon filters,chlorine smell in water,Planned
+15,2027-01-15,New blog,Electric geysers,geyser size for a family,Planned
+16,2027-01-16,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+17,2027-01-17,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+18,2027-01-18,New blog,Geyser care,descaling a geyser,Planned
+19,2027-01-19,New blog,Solar water heaters,solar heater size for a home,Planned
+20,2027-01-20,New blog,Heat pumps,what a heat pump water heater is,Planned
+21,2027-01-21,New blog,Pressure pumps,low water pressure causes,Planned
+22,2027-01-22,New blog,Smart pumps,constant pressure pumps explained,Planned
+23,2027-01-23,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+24,2027-01-24,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+25,2027-01-25,New blog,Tank automation,tank overflow prevention,Planned
+26,2027-01-26,New blog,Smart home,smart geyser scheduling,Planned
+27,2027-01-27,New blog,Rainwater harvesting,rainwater harvesting basics,Planned
+28,2027-01-28,New blog,Monsoon,water quality in monsoon,Planned
+29,2027-01-29,New blog,Summer,borewell yield dropping,Planned
+30,2027-01-30,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+31,2027-01-31,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+32,2027-02-01,New blog,Winter,geyser checklist for winter,Planned
+33,2027-02-02,New blog,Inverters,inverter size for a home,Planned
+34,2027-02-03,New blog,Batteries,battery water top-up,Planned
+35,2027-02-04,New blog,Apartments,hard water in apartments,Planned
+36,2027-02-05,New blog,Villas and homes,whole-house water plan,Planned
+37,2027-02-06,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+38,2027-02-07,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+39,2027-02-08,New blog,Business use,water softener for salons,Planned
+40,2027-02-09,New blog,Bengaluru areas,water checks in Whitefield homes,Planned
+41,2027-02-10,New blog,Buying help,questions before buying any water product,Planned
+42,2027-02-11,New blog,Hard water basics,what TDS means,Planned
+43,2027-02-12,New blog,Water softeners,softener size for a 2BHK,Planned
+44,2027-02-13,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+45,2027-02-14,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+46,2027-02-15,New blog,Softener care,which salt to use,Planned
+47,2027-02-16,New blog,Bathroom softeners,softener for rented flats,Planned
+48,2027-02-17,New blog,Washing machines,faded clothes causes,Planned
+49,2027-02-18,New blog,RO purifiers,purifier for borewell water,Planned
+50,2027-02-19,New blog,Purifier care,AMC or pay per visit,Planned
+51,2027-02-20,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+52,2027-02-21,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+53,2027-02-22,New blog,Sand filters,when you need a sand filter,Planned
+54,2027-02-23,New blog,Iron removal,brown stains in toilets,Planned
+55,2027-02-24,New blog,Carbon filters,what activated carbon removes,Planned
+56,2027-02-25,New blog,Electric geysers,instant vs storage geyser,Planned
+57,2027-02-26,New blog,Geyser care,hard water and heating element,Planned
+58,2027-02-27,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+59,2027-02-28,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+60,2027-03-01,New blog,Solar water heaters,flat plate vs evacuated tube,Planned
+61,2027-03-02,New blog,Heat pumps,heat pump for villas,Planned
+62,2027-03-03,New blog,Pressure pumps,top floor weak shower,Planned
+63,2027-03-04,New blog,Smart pumps,what a VFD does,Planned
+64,2027-03-05,New blog,Tank automation,automatic water level controller,Planned
+65,2027-03-06,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+66,2027-03-07,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+67,2027-03-08,New blog,Smart home,smart plug safety for heaters,Planned
+68,2027-03-09,New blog,Rainwater harvesting,rainwater filter choice,Planned
+69,2027-03-10,New blog,Monsoon,tank cleaning after rain,Planned
+70,2027-03-11,New blog,Summer,tanker water quality,Planned
+71,2027-03-12,New blog,Winter,warm bath and hard water,Planned
+72,2027-03-13,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+73,2027-03-14,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+74,2027-03-15,New blog,Inverters,pure sine vs square wave,Planned
+75,2027-03-16,New blog,Batteries,battery terminal care,Planned
+76,2027-03-17,New blog,Apartments,common softener for a society,Planned
+77,2027-03-18,New blog,Villas and homes,water setup for new construction,Planned
+78,2027-03-19,New blog,Business use,water for clinics,Planned
+79,2027-03-20,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+80,2027-03-21,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+81,2027-03-22,New blog,Bengaluru areas,water checks in Sarjapur Road homes,Planned
+82,2027-03-23,New blog,Buying help,MRP and final price,Planned
+83,2027-03-24,New blog,Hard water basics,TDS vs hardness,Planned
+84,2027-03-25,New blog,Water softeners,softener size for a villa,Planned
+85,2027-03-26,New blog,Softener care,resin replacement signs,Planned
+86,2027-03-27,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+87,2027-03-28,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+88,2027-03-29,New blog,Bathroom softeners,soft water for showers,Planned
+89,2027-03-30,New blog,Washing machines,detergent use in hard water,Planned
+90,2027-03-31,New blog,RO purifiers,purifier for municipal water,Planned
+91,2027-04-01,New blog,Purifier care,cleaning the storage tank,Planned
+92,2027-04-02,New blog,Sand filters,manual vs automatic sand filter,Planned
+93,2027-04-03,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+94,2027-04-04,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+95,2027-04-05,New blog,Iron removal,metallic taste in water,Planned
+96,2027-04-06,New blog,Carbon filters,carbon filter for Cauvery supply,Planned
+97,2027-04-07,New blog,Electric geysers,geyser noise from scale,Planned
+98,2027-04-08,New blog,Geyser care,geyser service frequency,Planned
+99,2027-04-09,New blog,Solar water heaters,solar heater with borewell water,Planned
+100,2027-04-10,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+101,2027-04-11,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+102,2027-04-12,New blog,Heat pumps,heat pump running cost factors,Planned
+103,2027-04-13,New blog,Pressure pumps,pressure pump size for a home,Planned
+104,2027-04-14,New blog,Smart pumps,dry-run protection,Planned
+105,2027-04-15,New blog,Tank automation,sump to overhead tank control,Planned
+106,2027-04-16,New blog,Smart home,voice control basics,Planned
+107,2027-04-17,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+108,2027-04-18,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+109,2027-04-19,New blog,Rainwater harvesting,first flush diverter,Planned
+110,2027-04-20,New blog,Monsoon,muddy water after heavy rain,Planned
+111,2027-04-21,New blog,Summer,testing tanker water,Planned
+112,2027-04-22,New blog,Winter,solar heater on cloudy days,Planned
+113,2027-04-23,New blog,Inverters,lithium vs tubular battery,Planned
+114,2027-04-24,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+115,2027-04-25,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+116,2027-04-26,New blog,Batteries,battery replacement signs,Planned
+117,2027-04-27,New blog,Apartments,per-flat vs central softener,Planned
+118,2027-04-28,New blog,Villas and homes,plumbing provision for softener,Planned
+119,2027-04-29,New blog,Business use,water for restaurants,Planned
+120,2027-04-30,New blog,Bengaluru areas,water checks in Marathahalli,Planned
+121,2027-05-01,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+122,2027-05-02,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+123,2027-05-03,New blog,Buying help,what a home visit checks,Planned
+124,2027-05-04,New blog,Hard water basics,how to test water at home,Planned
+125,2027-05-05,New blog,Water softeners,salt use per month,Planned
+126,2027-05-06,New blog,Softener care,water still hard after softener,Planned
+127,2027-05-07,New blog,Bathroom softeners,hard water and hair,Planned
+128,2027-05-08,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+129,2027-05-09,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+130,2027-05-10,New blog,Washing machines,descaling a washing machine,Planned
+131,2027-05-11,New blog,RO purifiers,when to change RO filters,Planned
+132,2027-05-12,New blog,Purifier care,purifier after a long holiday,Planned
+133,2027-05-13,New blog,Sand filters,backwash explained,Planned
+134,2027-05-14,New blog,Iron removal,iron filter vs softener,Planned
+135,2027-05-15,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+136,2027-05-16,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+137,2027-05-17,New blog,Carbon filters,carbon media life,Planned
+138,2027-05-18,New blog,Electric geysers,geyser takes long to heat,Planned
+139,2027-05-19,New blog,Geyser care,rusty hot water,Planned
+140,2027-05-20,New blog,Solar water heaters,cleaning solar tubes,Planned
+141,2027-05-21,New blog,Heat pumps,heat pump noise and placement,Planned
+142,2027-05-22,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+143,2027-05-23,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+144,2027-05-24,New blog,Pressure pumps,pump for rain shower,Planned
+145,2027-05-25,New blog,Smart pumps,water hammer and soft start,Planned
+146,2027-05-26,New blog,Tank automation,motor dry run risk,Planned
+147,2027-05-27,New blog,Smart home,motor control from phone,Planned
+148,2027-05-28,New blog,Rainwater harvesting,filter cleaning before monsoon,Planned
+149,2027-05-29,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+150,2027-05-30,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+151,2027-05-31,New blog,Monsoon,purifier care in monsoon,Planned
+152,2027-06-01,New blog,Summer,saving water at home,Planned
+153,2027-06-02,New blog,Winter,morning hot water demand,Planned
+154,2027-06-03,New blog,Inverters,running a purifier on inverter,Planned
+155,2027-06-04,New blog,Batteries,tubular battery life factors,Planned
+156,2027-06-05,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+157,2027-06-06,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+158,2027-06-07,New blog,Apartments,pressure problems in high rises,Planned
+159,2027-06-08,New blog,Villas and homes,loop line for drinking water,Planned
+160,2027-06-09,New blog,Business use,water for PG and hostels,Planned
+161,2027-06-10,New blog,Bengaluru areas,water checks in Yelahanka,Planned
+162,2027-06-11,New blog,Buying help,dealer vs online purchase,Planned
+163,2027-06-12,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+164,2027-06-13,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+165,2027-06-14,New blog,Hard water basics,why soap does not lather,Planned
+166,2027-06-15,New blog,Water softeners,what regeneration is,Planned
+167,2027-06-16,New blog,Softener care,low flow after softener,Planned
+168,2027-06-17,New blog,Bathroom softeners,hard water and skin feel,Planned
+169,2027-06-18,New blog,Washing machines,softener for washing machine inlet,Planned
+170,2027-06-19,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+171,2027-06-20,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+172,2027-06-21,New blog,RO purifiers,RO water taste change,Planned
+173,2027-06-22,New blog,Purifier care,pre-filter cleaning,Planned
+174,2027-06-23,New blog,Sand filters,sand filter sizing,Planned
+175,2027-06-24,New blog,Iron removal,iron filter backwash,Planned
+176,2027-06-25,New blog,Carbon filters,carbon filter vs purifier,Planned
+177,2027-06-26,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+178,2027-06-27,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+179,2027-06-28,New blog,Electric geysers,high bill from geyser,Planned
+180,2027-06-29,New blog,Geyser care,geyser leaking checks,Planned
+181,2027-06-30,New blog,Solar water heaters,hot water in monsoon,Planned
+182,2027-07-01,New blog,Heat pumps,heat pump vs electric geyser,Planned
+183,2027-07-02,New blog,Pressure pumps,single pump vs booster set,Planned
+184,2027-07-03,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+185,2027-07-04,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+186,2027-07-05,New blog,Smart pumps,pump keeps starting and stopping,Planned
+187,2027-07-06,New blog,Tank automation,phone alerts for tank level,Planned
+188,2027-07-07,New blog,Smart home,power cut behaviour of valves,Planned
+189,2027-07-08,New blog,Rainwater harvesting,rooftop area and water collected,Planned
+190,2027-07-09,New blog,Monsoon,pump safety in flooding,Planned
+191,2027-07-10,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+192,2027-07-11,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+193,2027-07-12,New blog,Summer,pump dry run in summer,Planned
+194,2027-07-13,New blog,Winter,dry skin and hard water,Planned
+195,2027-07-14,New blog,Inverters,can a pump run on inverter,Planned
+196,2027-07-15,New blog,Batteries,charging after long power cut,Planned
+197,2027-07-16,New blog,Apartments,society water testing,Planned
+198,2027-07-17,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+199,2027-07-18,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+200,2027-07-19,New blog,Villas and homes,space planning for filters,Planned
+201,2027-07-20,New blog,Business use,water for hotels laundry,Planned
+202,2027-07-21,New blog,Bengaluru areas,water checks in Hennur and Kothanur,Planned
+203,2027-07-22,New blog,Buying help,warranty registration,Planned
+204,2027-07-23,New blog,Hard water basics,white stains on taps,Planned
+205,2027-07-24,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+206,2027-07-25,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+207,2027-07-26,New blog,Water softeners,manual vs automatic softener,Planned
+208,2027-07-27,New blog,Softener care,softener leaking checks,Planned
+209,2027-07-28,New blog,Bathroom softeners,stains on glass partitions,Planned
+210,2027-07-29,New blog,Washing machines,dishwasher spots,Planned
+211,2027-07-30,New blog,RO purifiers,RO reject water reuse,Planned
+212,2027-07-31,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+213,2027-08-01,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+214,2027-08-02,New blog,Purifier care,UV lamp replacement,Planned
+215,2027-08-03,New blog,Sand filters,sand particles in taps,Planned
+216,2027-08-04,New blog,Iron removal,iron and clothes,Planned
+217,2027-08-05,New blog,Carbon filters,odour in overhead tank,Planned
+218,2027-08-06,New blog,Electric geysers,BEE star rating,Planned
+219,2027-08-07,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+220,2027-08-08,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+221,2027-08-09,New blog,Geyser care,thermostat setting,Planned
+222,2027-08-10,New blog,Solar water heaters,electric backup in solar heaters,Planned
+223,2027-08-11,New blog,Heat pumps,heat pump for hostels,Planned
+224,2027-08-12,New blog,Pressure pumps,pressure pump noise,Planned
+225,2027-08-13,New blog,Smart pumps,pump energy saving factors,Planned
+226,2027-08-14,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+227,2027-08-15,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+228,2027-08-16,New blog,Tank automation,sensor types for tanks,Planned
+229,2027-08-17,New blog,Smart home,smart water leak alerts,Planned
+230,2027-08-18,New blog,Rainwater harvesting,sump storage for rainwater,Planned
+231,2027-08-19,New blog,Monsoon,electrical safety near water,Planned
+232,2027-08-20,New blog,Summer,TDS change in summer,Planned
+233,2027-08-21,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+234,2027-08-22,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+235,2027-08-23,New blog,Winter,geyser safety with children,Planned
+236,2027-08-24,New blog,Inverters,backup time factors,Planned
+237,2027-08-25,New blog,Batteries,warranty terms to check,Planned
+238,2027-08-26,New blog,Apartments,tank cleaning schedule,Planned
+239,2027-08-27,New blog,Villas and homes,renovation water checklist,Planned
+240,2027-08-28,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+241,2027-08-29,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+242,2027-08-30,New blog,Business use,water for schools,Planned
+243,2027-08-31,New blog,Bengaluru areas,water checks in Electronic City,Planned
+244,2027-09-01,New blog,Buying help,installation day checklist,Planned
+245,2027-09-02,New blog,Hard water basics,hard water and pipes,Planned
+246,2027-09-03,New blog,Water softeners,softener vs RO purifier,Planned
+247,2027-09-04,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+248,2027-09-05,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+249,2027-09-06,New blog,Softener care,yearly service checklist,Planned
+250,2027-09-07,New blog,Bathroom softeners,protecting bath fittings,Planned
+251,2027-09-08,New blog,Washing machines,towels turning stiff,Planned
+252,2027-09-09,New blog,RO purifiers,what a TDS controller does,Planned
+253,2027-09-10,New blog,Purifier care,bad smell from purifier,Planned
+254,2027-09-11,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+255,2027-09-12,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+256,2027-09-13,New blog,Sand filters,sand filter media life,Planned
+257,2027-09-14,New blog,Iron removal,testing for iron,Planned
+258,2027-09-15,New blog,Carbon filters,carbon filter placement,Planned
+259,2027-09-16,New blog,Electric geysers,geyser safety valve,Planned
+260,2027-09-17,New blog,Geyser care,glass-lined vs steel tank,Planned
+261,2027-09-18,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+262,2027-09-19,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+263,2027-09-20,New blog,Solar water heaters,roof space needed,Planned
+264,2027-09-21,New blog,Heat pumps,heat pump maintenance,Planned
+265,2027-09-22,New blog,Pressure pumps,pressure tank role,Planned
+266,2027-09-23,New blog,Smart pumps,pump for apartment blocks,Planned
+267,2027-09-24,New blog,Tank automation,retrofit in old homes,Planned
+268,2027-09-25,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+269,2027-09-26,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+270,2027-09-27,New blog,Smart home,automation for villas,Planned
+271,2027-09-28,New blog,Rainwater harvesting,borewell recharge basics,Planned
+272,2027-09-29,New blog,Monsoon,gutter and pipe checks,Planned
+273,2027-09-30,New blog,Summer,storage planning,Planned
+274,2027-10-01,New blog,Winter,heating bill in winter,Planned
+275,2027-10-02,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+276,2027-10-03,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+277,2027-10-04,New blog,Inverters,inverter placement,Planned
+278,2027-10-05,New blog,Batteries,battery ventilation,Planned
+279,2027-10-06,New blog,Apartments,society pump maintenance,Planned
+280,2027-10-07,New blog,Villas and homes,independent house pump setup,Planned
+281,2027-10-08,New blog,Business use,water for gyms,Planned
+282,2027-10-09,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+283,2027-10-10,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+284,2027-10-11,New blog,Bengaluru areas,water checks in KR Puram,Planned
+285,2027-10-12,New blog,Buying help,AMC contract points,Planned
+286,2027-10-13,New blog,Hard water basics,borewell vs Cauvery water,Planned
+287,2027-10-14,New blog,Water softeners,where to install a softener,Planned
+288,2027-10-15,New blog,Softener care,power cut and softener settings,Planned
+289,2027-10-16,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+290,2027-10-17,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+291,2027-10-18,New blog,Bathroom softeners,one softener for two bathrooms,Planned
+292,2027-10-19,New blog,Washing machines,inlet filter cleaning,Planned
+293,2027-10-20,New blog,RO purifiers,mineral cartridge explained,Planned
+294,2027-10-21,New blog,Purifier care,purifier leak checks,Planned
+295,2027-10-22,New blog,Sand filters,sand filter for apartments,Planned
+296,2027-10-23,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+297,2027-10-24,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+298,2027-10-25,New blog,Iron removal,iron filter care,Planned
+299,2027-10-26,New blog,Carbon filters,discoloured water causes,Planned
+300,2027-10-27,New blog,Electric geysers,anode rod explained,Planned
+301,2027-10-28,New blog,Geyser care,old geyser replacement signs,Planned
+302,2027-10-29,New blog,Solar water heaters,solar tank leak signs,Planned
+303,2027-10-30,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+304,2027-10-31,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+305,2027-11-01,New blog,Heat pumps,heat pump with hard water,Planned
+306,2027-11-02,New blog,Pressure pumps,suction vs booster pump,Planned
+307,2027-11-03,New blog,Smart pumps,pump placement,Planned
+308,2027-11-04,New blog,Tank automation,manual override need,Planned
+309,2027-11-05,New blog,Smart home,wiring checks before automation,Planned
+310,2027-11-06,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+311,2027-11-07,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+312,2027-11-08,New blog,Rainwater harvesting,Bengaluru rainwater rules to check,Planned
+313,2027-11-09,New blog,Monsoon,standing water near sump,Planned
+314,2027-11-10,New blog,Summer,leak check before summer,Planned
+315,2027-11-11,New blog,Winter,service booking before winter,Planned
+316,2027-11-12,New blog,Inverters,inverter for work from home,Planned
+317,2027-11-13,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+318,2027-11-14,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+319,2027-11-15,New blog,Batteries,old battery disposal,Planned
+320,2027-11-16,New blog,Apartments,rainwater for societies,Planned
+321,2027-11-17,New blog,Villas and homes,hot water plan for villas,Planned
+322,2027-11-18,New blog,Business use,water for small offices,Planned
+323,2027-11-19,New blog,Bengaluru areas,water checks in Hebbal,Planned
+324,2027-11-20,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+325,2027-11-21,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+326,2027-11-22,New blog,Buying help,when repair beats replacement,Planned
+327,2027-11-23,New blog,Hard water basics,how to read a water test report,Planned
+328,2027-11-24,New blog,Water softeners,softener buying mistakes,Planned
+329,2027-11-25,New blog,Softener care,cost of running a softener,Planned
+330,2027-11-26,New blog,Bathroom softeners,wall-mounted softener space,Planned
+331,2027-11-27,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+332,2027-11-28,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+333,2027-11-29,New blog,Washing machines,appliance life and scale,Planned
+334,2027-11-30,New blog,RO purifiers,low RO flow causes,Planned
+335,2027-12-01,New blog,Purifier care,genuine spares and why,Planned
+336,2027-12-02,New blog,Sand filters,filter order before a softener,Planned
+337,2027-12-03,New blog,Iron removal,rotten egg smell in water,Planned
+338,2027-12-04,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+339,2027-12-05,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+340,2027-12-06,New blog,Carbon filters,what carbon cannot remove,Planned
+341,2027-12-07,New blog,Electric geysers,geyser for high-rise flats,Planned
+342,2027-12-08,New blog,Geyser care,geyser before winter,Planned
+343,2027-12-09,New blog,Solar water heaters,solar vs heat pump,Planned
+344,2027-12-10,New blog,Heat pumps,when a heat pump is not suited,Planned
+345,2027-12-11,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+346,2027-12-12,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+347,2027-12-13,New blog,Pressure pumps,pipe block or weak pump,Planned
+348,2027-12-14,New blog,Smart pumps,pump service checks,Planned
+349,2027-12-15,New blog,Tank automation,finding hidden leaks,Planned
+350,2027-12-16,New blog,Smart home,automation for elderly parents,Planned
+351,2027-12-17,New blog,Rainwater harvesting,harvesting mistakes,Planned
+352,2027-12-18,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+353,2027-12-19,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+354,2027-12-20,New blog,Monsoon,monsoon home checklist,Planned
+355,2027-12-21,New blog,Summer,solar heater in summer,Planned
+356,2027-12-22,New blog,Winter,heat pump in cool weather,Planned
+357,2027-12-23,New blog,Inverters,inverter buying mistakes,Planned
+358,2027-12-24,New blog,Batteries,load calculation basics,Planned
+359,2027-12-25,Social recap,Social,"Repost the best blog of this week, same facts",Planned
+360,2027-12-26,Refresh,Update,"Check facts, links and contacts on one old blog",Planned
+361,2027-12-27,New blog,Apartments,proposal checklist for committees,Planned
+362,2027-12-28,New blog,Villas and homes,bundling service visits,Planned
+363,2027-12-29,New blog,Business use,maintenance records for businesses,Planned
+364,2027-12-30,New blog,Bengaluru areas,water checks in Kanakapura Road,Planned
+365,2027-12-31,New blog,Buying help,how to compare two quotes,Planned
